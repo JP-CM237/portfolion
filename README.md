@@ -1,2 +1,2 @@
 # portfolion
-THis is my portfolio made using GODOT as an IDE
+This is my portfolio made using Godot as the IDE
